@@ -100,7 +100,7 @@ Crée 27 caractéristiques organisées en trois catégories :
 ## 👥 Contributeurs
 
 - [OURAHMA Maroua](www.github.com/ourahma)
-- [ANEJJAR Wimae](wwww.github.com/wiameanejjar)
+- [ANEJJAR Wiame](wwww.github.com/wiameanejjar)
 - [ZERHOUANI Oumaima](www.github.com/OumaimaZer)
 
 ## 📄 Licence
