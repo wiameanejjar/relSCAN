@@ -165,4 +165,5 @@ def get_feature_names_from_preprocessor(preprocessor):
                 all_features.extend(cols)
 
     return all_features
-
+def flatten_array(X):
+    return X.ravel()

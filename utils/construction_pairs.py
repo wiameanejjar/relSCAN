@@ -113,3 +113,19 @@ def get_gold_label(entity1, entity2, doc):
             return 1  # Relation CID trouvée
     
     return 0  # Pas de relation CID
+
+def check_co_occurrence(sentence, entity1_text, entity2_text):
+    """Vérifie si deux entités co-occurrent dans une même phrase"""
+    if not sentence or not entity1_text or not entity2_text:
+        return False
+    
+    sentence_lower = sentence.lower()
+    entity1_lower = entity1_text.lower()
+    entity2_lower = entity2_text.lower()
+    
+    # Gérer les tirets remplacés par underscores
+    entity1_lower_alt = entity1_lower.replace('-', '_')
+    entity2_lower_alt = entity2_lower.replace('-', '_')
+    
+    return ((entity1_lower in sentence_lower or entity1_lower_alt in sentence_lower) and
+            (entity2_lower in sentence_lower or entity2_lower_alt in sentence_lower))
