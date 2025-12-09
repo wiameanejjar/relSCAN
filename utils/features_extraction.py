@@ -3,8 +3,6 @@ import re
 import spacy
 nlp = spacy.load("en_core_web_sm")
 
-
-
 def get_pos_path(pos_tags, position, path_length=3):
     """Extrait un chemin POS autour d'une position"""
     start = max(0, position - path_length)
